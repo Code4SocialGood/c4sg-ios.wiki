@@ -1,5 +1,3 @@
-# Code for Social Good - iOS App Style Guide
-
 This style guide was forked from [LinkedIn's](https://github.com/linkedin/swift-style-guide) guide. Also, be sure to read [Apple's API Design Guidelines](https://swift.org/documentation/api-design-guidelines/) for their basic guidelines.
 
 Specifics from these guidelines + additional remarks are mentioned below.
